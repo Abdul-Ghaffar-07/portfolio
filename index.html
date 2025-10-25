@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abdul Ghaffar — Portfolio</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7dd3fc}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.5;margin:0;background:linear-gradient(180deg,#071029 0%, #07162a 100%);color:#e6eef6}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;object-fit:cover}
+    h1{font-size:28px;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:24px}
+    .card{background:rgba(255,255,255,0.03);padding:18px;border-radius:12px}
+    .about{white-space:pre-wrap}
+    .projects{display:grid;gap:12px}
+    .proj{display:flex;gap:12px;align-items:center}
+    .proj .thumb{width:84px;height:60px;border-radius:8px;background:linear-gradient(135deg,#0ea5a5,#7dd3fc);flex:0 0 84px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:rgba(255,255,255,0.04);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    a.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#60a5fa);color:#022;text-decoration:none;font-weight:600}
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr;}.brand h1{font-size:20px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="ghaffar.jpg" alt="Abdul Ghaffar" class="avatar" />
+        <div>
+          <h1>Abdul Ghaffar S</h1>
+          <p class="lead">Final-Year B.Tech IT Student • Aspiring Software Engineer</p>
+        </div>
+      </div>
+      <div>
+        <a class="btn" href="Abdul_Ghaffar_Resume.pdf" download>Download CV</a>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section>
+        <div class="card">
+          <h2>About</h2>
+          <p class="about">I’m <strong>Abdul Ghaffar</strong>, a final-year B.Tech Information Technology student from DR. MGR Educational and Research Institute (2022–2026). Passionate about software development, I have hands-on experience in <strong>Python</strong>, <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>, and I’m currently exploring <strong>Java</strong> and <strong>Spring Boot</strong>. I enjoy building efficient, user-focused web applications and continuously improving my skills to become a proficient Software Engineer.</p>
+          <div style="margin-top:12px">
+            <a class="btn" href="Abdul_Ghaffar_Resume.pdf" download>Download CV</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2>Projects</h2>
+          <div class="projects">
+            <article class="proj">
+              <div class="thumb"></div>
+              <div>
+                <strong>Python File Handling</strong>
+                <div style="color:var(--muted);font-size:13px">Integrated Python with HTML, CSS, and JavaScript to create a <strong>Stock Analysis Dashboard</strong> for real-time insights.</div>
+              </div>
+            </article>
+
+            <article class="proj">
+              <div class="thumb"></div>
+              <div>
+                <strong>AI Agent using n8n</strong>
+                <div style="color:var(--muted);font-size:13px">Designed and implemented an <strong>AI automation agent</strong> using n8n to perform smart task flows and data processing.</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2>Education</h2>
+          <p style="color:var(--muted);margin:6px 0"><strong>DR. MGR Educational and Research Institute</strong><br>B.Tech Information Technology (2022–2026)</p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2>Certificates</h2>
+          <ul style="color:var(--muted);margin:6px 0 0 20px">
+            <li>IPv6 Forum Certified — Fundamentals of IPv6</li>
+            <li>CISCO Certified — Python Essentials</li>
+            <li>TecXpera Technologies — Full Stack Web Development</li>
+            <li>BSNL — Industrial Visit</li>
+            <li>NPTEL — Google Cloud Computing</li>
+          </ul>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>Technical Skills</h3>
+          <div class="skills">
+            <div class="skill">Python</div>
+            <div class="skill">Basic Java</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">n8n</div>
+            <div class="skill">Spring Boot (Learning)</div>
+            <div class="skill">MySQL (Basic)</div>
+            <div class="skill">SDLC</div>
+            <div class="skill">Problem Solving</div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px" id="contact">
+          <h3>Contact</h3>
+          <div class="contact">
+            <div style="color:var(--muted);font-size:14px">Email: <a href="mailto:abdulghaffars7777@gmail.com" style="color:var(--accent)">abdulghaffars7777@gmail.com</a></div>
+            <div style="color:var(--muted);font-size:14px">Phone: <a href="tel:+918939730456" style="color:var(--accent)">8939730456</a></div>
+            <div style="color:var(--muted);font-size:14px">Location: Chennai, Tamil Nadu</div>
+            <a style="margin-top:8px" class="btn" href="mailto:abdulghaffars7777@gmail.com">Email me</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Languages</h3>
+          <div class="skills">
+            <div class="skill">English</div>
+            <div class="skill">Urdu</div>
+            <div class="skill">Hindi</div>
+            <div class="skill">Tamil</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Crafted with ♥ by Abdul Ghaffar — 2025
+    </footer>
+  </div>
+</body>
+</html>
